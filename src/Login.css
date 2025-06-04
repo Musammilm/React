@@ -1,0 +1,44 @@
+/* This is valid CSS — no JS object syntax */
+.login-page {
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://images.pexels.com/photos/531880/pexels-photo-531880.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-container {
+    backdrop-filter: blur(5px);
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  }
+  
+  .login-box input,
+  .login-box button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .login-button {
+    background-color: #1e1e1e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .signup-button {
+    background: none;
+    color: #007bff;
+    border: none;
+    cursor: pointer;
+  }
+  
